@@ -3,7 +3,7 @@
 **Data Analyst / Data Scientist junior · Chargée d'études statistiques**<br>
 Double compétence **statistique** et **banque-assurance** · disponible immédiatement
 
-Diplômée de deux masters : **Études économiques et statistiques** (Université Lumière Lyon 2) et **Analyse quantitative et marketing de l'assurance** (Institut du Risque et de l'Assurance, Le Mans Université). J'aime les projets qui partent d'une question métier et finissent par une décision chiffrée, expliquée simplement.
+Diplômée de deux masters : **Études économiques et statistiques** (Université Lumière Lyon 2) et **Analyse quantitative et marketing de l'assurance** (Institut du Risque et de l'Assurance, Le Mans Université). J'aime les projets qui partent d'une question métier et finissent par une décision chiffrée.
 
 ---
 
